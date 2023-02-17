@@ -1,5 +1,5 @@
 # Creating your settings file(s)
-Settings parameters for PowerGenome are defined in one or more YAML files. The sections below follow the multi-file format provided as an example. Many parameters are independent of each other, but some will need to be modified depending on the technologies or model regions that you choose.
+Settings parameters are defined in one or more YAML files. The sections below follow the multi-file format provided as an example. Many parameters are independent of each other, but some will need to be modified depending on the technologies or model regions that you choose.
 ## Model definition
 The first decisions to make when settings up a system are (1) define the geographic model regions and (2) set the planning periods. Model regions (model_regions) consist of one or more [IPM Regions](https://github.com/PowerGenome/PowerGenome/wiki/Geospatial-Mappings#ipm-regions). If a model region is composed of multiple IPM regions, it should be defined in region_aggregations.
 
